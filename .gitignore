@@ -1,0 +1,13 @@
+# OS / editors
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Node (in case npm is used locally)
+node_modules/
+.npm/
+
+# Vercel
+.vercel/
