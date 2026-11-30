@@ -1,0 +1,4 @@
+{
+  "name": "myportfolio",
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+}
